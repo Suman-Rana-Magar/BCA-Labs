@@ -1,0 +1,19 @@
+# Compiled Java files
+*.class
+
+# Java build output
+*.jar
+*.war
+*.ear
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.ico
+*.svg
+*.webp
+*.tif
+*.tiff
